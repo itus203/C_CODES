@@ -1,0 +1,20 @@
+#include<stdio.h>
+#include<math.h>
+/*int main (){
+int num;
+scanf("%d",&num);
+double result=sqrt(num);
+printf("%lf",result);
+
+}*/
+#include<stdio.h>
+#include<math.h>
+
+int main() {
+    int num;
+    scanf("%d", &num);
+    double result = sqrt(num);
+    printf("%lf", result);
+    return 0;
+}
+
